@@ -1,0 +1,15 @@
+---
+description: restaurant-temp master build plan — phases, IA, and constraints
+alwaysApply: true
+---
+
+# Master plan
+
+Read and follow `docs/MASTER_PLAN.md` for all feature work on this project.
+
+- Build the next incomplete phase unless the user names a phase or pack.
+- Core homepage only by default; optional packs stay behind flags and off until asked.
+- Config lives in `src/lib/site.ts` and `src/lib/menu.ts`; do not scatter hardcoding.
+- Never invent backends, fake reviews, Instagram feeds, or booking APIs.
+- Preserve the Next.js managed block in `AGENTS.md`; check `node_modules/next/dist/docs/` before new Next APIs.
+- Prefer Server Components; add dependencies only when a phase task requires them.
